@@ -6,7 +6,7 @@ app.use(express.json());
 
 let books = [
     {id: 1, title: "Harry Potter1", author: "Author 1"},
-    {id: 2, title: "Lord of the Rings", author: "Author 2"}
+    {id: 2, title: "Lord of the Rings1", author: "Author 2"}
 ];
 
 app.get('/api/books', (req, res) => {
